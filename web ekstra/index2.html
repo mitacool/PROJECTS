@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Jawa Kediri - Cita Rasa Autentik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --kayu-gelap: #3d2b1f;
+            --kayu-muda: #8b5a2b;
+            --aksen-emas: #d4af37;
+            --bg-cream: #fdfaf5;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-cream); }
+        .bg-wood { background-color: var(--kayu-gelap); }
+        .text-gold { color: var(--aksen-emas); }
+        .border-jawa { border-image: url('https://www.transparenttextures.com/patterns/batik-fractal.png') 30 round; }
+    </style>
+</head>
+<body>
+
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="hidden md:flex space-x-8 font-semibold text-gray-700 flex-1 justify-center">
+                <a href="#home" class="hover:text-amber-800">Beranda</a>
+                <a href="#menu" class="hover:text-amber-800">Menu</a>
+                <a href="#layanan" class="hover:text-amber-800">Layanan</a>
+                <a href="#testimoni" class="hover:text-amber-800">Testimoni</a>
+            </div>
+            
+            <div class="flex-none">
+                <h2 class="text-2xl font-bold text-amber-900 italic">Rumah Jawa <span class="text-amber-600">Kediri</span></h2>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1470" alt="Interior Rumah Jawa" class="w-full h-full object-cover brightness-50">
+        </div>
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="text-5xl md:text-7xl mb-4 leading-tight">Kehangatan Tradisi<br>di Setiap Sajian</h1>
+            <p class="text-lg md:text-xl mb-8 font-light max-w-2xl mx-auto">Nikmati hidangan nusantara dengan suasana rumah joglo yang tenang dan mewah di jantung Kediri.</p>
+            <a href="https://wa.me/6285000000" class="bg-amber-700 hover:bg-amber-800 text-white px-8 py-3 rounded-full transition-all duration-300 shadow-lg">Reservasi Sekarang</a>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-20 bg-stone-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-amber-900 mb-2">Layanan Kami</h2>
+                <div class="w-24 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border-b-4 border-amber-700">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=500" class="h-48 w-full object-cover" alt="Halal Bihalal">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Acara Sosial</h3>
+                        <p class="text-gray-600 text-sm">Sempurna untuk Halal Bihalal, Reuni, dan silaturahmi komunitas dengan kapasitas besar.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border-b-4 border-amber-700">
+                    <img src="https://images.unsplash.com/photo-1526676023131-d352423b0694?auto=format&fit=crop&q=80&w=500" class="h-48 w-full object-cover" alt="Rapat">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Profesional</h3>
+                        <p class="text-gray-600 text-sm">Menyediakan ruang untuk Rapat Koordinasi dan Pelatihan dengan suasana yang kondusif.</p>
+                        <img 
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border-b-4 border-amber-700">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&q=80&w=500" class="h-48 w-full object-cover" alt="Outdoor">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Outdoor & Camp</h3>
+                        <p class="text-gray-600 text-sm">Area luas yang cocok untuk kegiatan luar ruangan seperti perkemahan pramuka.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="py-20 bg-wood text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl mb-12">Apa Kata Mereka?</h2>
+            <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto italic">
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                    <p class="mb-4">"Nasi Ayam Gepreknya juara! Suasananya bener-bener berasa di rumah sendiri tapi versi lebih mewah. Sangat rekomen buat kumpul keluarga."</p>
+                    <span class="font-bold text-amber-400">- Andi Pratama</span>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                    <p class="mb-4">"Tempat favorit buat rapat kantor. Tenang, sejuk, dan camilan tahu baksonya enak banget. Kopinya juga autentik."</p>
+                    <span class="font-bold text-amber-400">- Siska Wahyuni</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-300 py-12 border-t-2 border-amber-800">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h3 class="text-white text-xl mb-4">Kontak Kami</h3>
+                <p class="mb-2">📞 WhatsApp: 085-----</p>
+                <p>📧 Email: info@rumahjawakdiri.com</p>
+                <p class="mt-4 font-semibold text-amber-500">Estimasi Harga: Rp 25rb - 50rb / porsi</p>
+            </div>
+            
+            <div>
+                <h3 class="text-white text-xl mb-4">Lokasi</h3>
+                <p>Tambakrejo Kidul, Tambakrejo, <br>Kec. Gurah, Kabupaten Kediri,<br>Jawa Timur 64181</p>
+            </div>
+
+            <div>
+                <h3 class="text-white text-xl mb-4">Google Maps</h3>
+                <div class="w-full h-32 bg-stone-800 rounded overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.5!2d112.1!3d-7.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwNDgnMDAuMCJTIDExMsKwMDYnMDAuMCJF!5e0!3m2!1sid!2sid!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-stone-800 text-sm">
+            &copy; 2024 Rumah Jawa Kediri. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

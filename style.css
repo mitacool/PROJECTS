@@ -1,0 +1,12 @@
+h1 {
+    color:rgb(23, 251, 255);
+}
+
+p{
+    color:deepskyblue;
+}
+
+img {
+    border: 2px solid powderblue;
+    outline: 2px dimgray;
+}
